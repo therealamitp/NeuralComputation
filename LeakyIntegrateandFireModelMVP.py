@@ -28,7 +28,7 @@ v_trace = StateMonitor(lif, 'v', record=True)
 run(0.1*second)
 
 plt.figure(1)
-plt.plot(v_trace.t/ms, v_trace.v[0]/mV)  # <-- fix here
+plt.plot(v_trace.t/ms, v_trace.v[0]/mV)  
 plt.xlabel('Time (ms)', fontsize=14)
 plt.ylabel('v (mV)', fontsize=14)
 plt.yticks([0,4,8,12,16])
