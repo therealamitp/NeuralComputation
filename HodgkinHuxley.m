@@ -161,7 +161,7 @@ function HodgkinHuxley
     ylabel('Voltage (mV) / Conductance (mS/cm^2)');
     title('Hodgkin-Huxley Action Potential and Ion Conductances');
     grid on
-    drawnow; % ensure figure renders
+    drawnow; 
     
 
     m = m(1:end-1);
